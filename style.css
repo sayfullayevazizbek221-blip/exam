@@ -1,0 +1,14 @@
+button {
+  background-color: #4CAF50; /* yashil fon */
+  color: white;             /* oq matn */
+  padding: 12px 20px;       /* ichki joy */
+  border: none;             /* chegara olib tashlandi */
+  border-radius: 8px;       /* yumaloq burchaklar */
+  cursor: pointer;          /* sichqoncha olib borganda pointer */
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #45a049; /* ustiga borganda biroz to‘qroq yashil */
+}
